@@ -24,7 +24,7 @@ get_all_achievements(app_token: str)
 # Where app_token is the return value of the init() function
 ```
 
-This function will return all the achievements up to `3 * 10` (3 pages of 100. Please make an [issue](https://github.com/Seluj78/IntraPy/issues) if that ever becomes not enough). 
+This function will return all the achievements up to `3 * 100` (3 pages of 100. Please make an [issue](https://github.com/Seluj78/IntraPy/issues) if that ever becomes not enough). 
 
 The list of achievements will be returned in a list:
 ```json
