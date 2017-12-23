@@ -5,7 +5,7 @@ from IntraPy import accreditation_handler
 
 Once imported, Theses functions will be available to you:
 * [get_all_accreditations](#get_all_accreditations)
-* [get_accreditation_page](#get_accreditation_page)
+* [get_accreditation_page_number_and_size](#get_accreditation_page_number_and_size)
 * [get_accreditation_by_id](#get_accreditation_by_id)
 
 ## get_all_accreditations
@@ -57,13 +57,14 @@ you'll get something like this:
 [{'id': XXX, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX}, {'id': 2, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX}, {'id': 3, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX},...]
 ```
 
-## get_accreditation_page()
+## get_accreditation_page_number_and_size()
 ```python
-get_accredidation_page(app_token: str, page_number: int)
-# Where app_token is the return value of the init() function
-# and page_number the page number you want to get.
+get_accreditation_page_number_and_size(app_token: str, page_number: int, page_size: int)
+# Where app_token is the return value of the init() function,
+# page_number the page number you want to get
+# and page_size the number of accreditations you want per page
 ```
-This function will return to you `100` accreditations from page `page_number`.
+This function will return to you `page_size` of accreditations from page `page_number`
 The list of accreditations will be returned in a list:
 ```json
 [
@@ -98,7 +99,7 @@ from IntraPy import accreditation_handler
 
 app_token = IntraPy.init()
 
-print(accreditation_handler.get_accreditation_page(app_token, 1))
+print(accreditation_handler.get_accreditation_page(app_token, 1, 3))
 ```
 you'll get something like this:
 ```json
