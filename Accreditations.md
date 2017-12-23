@@ -54,7 +54,7 @@ print(accreditation_handler.get_all_accreditations(app_token))
 ```
 you'll get something like this:
 ```json
-[{'id': XXX, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX}, {'id': 2, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX}, {'id': 3, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX},
+[{'id': XXX, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX}, {'id': 2, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX}, {'id': 3, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX},...]
 ```
 
 ## get_accreditation_page()
@@ -98,10 +98,39 @@ from IntraPy import accreditation_handler
 
 app_token = IntraPy.init()
 
-print(accreditation_handler.get_all_accreditations(app_token))
+print(accreditation_handler.get_accreditation_page(app_token, 1))
 ```
 you'll get something like this:
 ```json
-[{'id': XXX, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX}, {'id': 2, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX}, {'id': 3, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX},
+[{'id': XXX, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX}, {'id': 2, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX}, {'id': 3, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX},...]
 ```
 ## get_accreditation_by_id()
+```python
+get_accredidation_by_id(app_token: str, accreditation_id: int)
+# Where app_token is the return value of the init() function
+# and accredidation_id the id of the accredidation you want to get more info on.
+```
+This function will return the info on a peculiar `id` you asked for.
+The info will be returned on a json form:
+```json
+{
+   'id':ID,
+   'name':'NAME',
+   'user_id':USER_ID,
+   'cursus_id':CURSUS_ID,
+   'validated':XXX
+}
+```
+Of course here the list is formatted but if you execute this:
+```python
+from IntraPy import IntraPy
+from IntraPy import accreditation_handler
+
+app_token = IntraPy.init()
+
+print(accreditation_handler.get_accreditation_by_id(app_token, 1))
+```
+you'll get something like this:
+```json
+{'id': ID, 'name': 'NAME', 'user_id': USER_ID, 'cursus_id': CURSUS_ID, 'validated': XXX}
+```
