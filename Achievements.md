@@ -7,7 +7,6 @@ Once imported, Theses functions will be available to you:
 * [get_all_achievements](#get_all_achievements)
 * [get_all_achievements_campus](#get_all_achievements_campus)
 * [get_all_achievements_cursus](#get_all_achievements_cursus)
-
 * [get_all_achievements_with_sort](#get_all_achievements_with_sort)
 * [get_all_achievements_with_filter](#get_all_achievements_with_filter)
 * [get_achievements_page_number_and_size](#get_achievements_page_number_and_size)
@@ -89,6 +88,160 @@ from IntraPy import achievement_handler
 app_token = IntraPy.init()
 
 print(achievement_handler.get_all_achievements(app_token))
+```
+you'll get something like this:
+```json
+[   { 'id':ID, 'name':'NAME', 'description':'DESCRIPTION', 'tier':'TIER', 'kind':'KIND', 'visible':XXX, 'image':'IMG', 'nbr_of_success':XXX, 'users_url':'USERS_URL', 'achievements':[ ], 'parent':XXX, 'title':XXX   },   { 'id':ID, 'name':'NAME', 'description':'DESCRIPTION', 'tier':'TIER', 'kind':'KIND', 'visible':XXX, 'image':'IMG', 'nbr_of_success':XXX, 'users_url':'USERS_URL', 'achievements':[ ], 'parent':XXX, 'title':XXX   },   { 'id':ID, 'name':'NAME', 'description':'DESCRIPTION', 'tier':'TIER', 'kind':'KIND', 'visible':XXX, 'image':'IMG', 'nbr_of_success':XXX, 'users_url':'USERS_URL', 'achievements':[ ], 'parent':XXX, 'title':XXX   },   ...]
+```
+
+## get_all_achievements_campus
+```python
+get_all_achievements_campus(app_token: str, campus_id: int)
+# Where app_token is the return value of the init() function
+# and campus_id the id of the campus you want to get all achievements from
+```
+
+This function will return all the achievements from a given campus up to `3 * 100` (3 pages of 100. Please make an [issue](https://github.com/Seluj78/IntraPy/issues) if that ever becomes not enough). 
+
+The list of achievements will be returned in a list:
+```json
+[
+   {
+      'id':ID,
+      'name':'NAME',
+      'description':'DESCRIPTION',
+      'tier':'TIER',
+      'kind':'KIND',
+      'visible':XXX,
+      'image':'IMG',
+      'nbr_of_success':XXX,
+      'users_url':'USERS_URL',
+      'achievements':[
+
+      ],
+      'parent':XXX,
+      'title':XXX
+   },
+   {
+      'id':ID,
+      'name':'NAME',
+      'description':'DESCRIPTION',
+      'tier':'TIER',
+      'kind':'KIND',
+      'visible':XXX,
+      'image':'IMG',
+      'nbr_of_success':XXX,
+      'users_url':'USERS_URL',
+      'achievements':[
+
+      ],
+      'parent':XXX,
+      'title':XXX
+   },
+   {
+      'id':ID,
+      'name':'NAME',
+      'description':'DESCRIPTION',
+      'tier':'TIER',
+      'kind':'KIND',
+      'visible':XXX,
+      'image':'IMG',
+      'nbr_of_success':XXX,
+      'users_url':'USERS_URL',
+      'achievements':[
+
+      ],
+      'parent':XXX,
+      'title':XXX
+   },
+   ...
+]
+```
+Of course here the list is formatted but if you execute this:
+```python
+from IntraPy import IntraPy
+from IntraPy import achievement_handler
+
+app_token = IntraPy.init()
+
+print(achievement_handler.get_all_achievements_campus(app_token))
+```
+you'll get something like this:
+```json
+[   { 'id':ID, 'name':'NAME', 'description':'DESCRIPTION', 'tier':'TIER', 'kind':'KIND', 'visible':XXX, 'image':'IMG', 'nbr_of_success':XXX, 'users_url':'USERS_URL', 'achievements':[ ], 'parent':XXX, 'title':XXX   },   { 'id':ID, 'name':'NAME', 'description':'DESCRIPTION', 'tier':'TIER', 'kind':'KIND', 'visible':XXX, 'image':'IMG', 'nbr_of_success':XXX, 'users_url':'USERS_URL', 'achievements':[ ], 'parent':XXX, 'title':XXX   },   { 'id':ID, 'name':'NAME', 'description':'DESCRIPTION', 'tier':'TIER', 'kind':'KIND', 'visible':XXX, 'image':'IMG', 'nbr_of_success':XXX, 'users_url':'USERS_URL', 'achievements':[ ], 'parent':XXX, 'title':XXX   },   ...]
+```
+
+## get_all_achievements_cursus
+```python
+get_all_achievements_cursus(app_token: str, cursus_id: int)
+# Where app_token is the return value of the init() function
+# and cursus_id the id of the cursus you want to get all achievements from
+```
+
+This function will return all the achievements from a given cursus up to `3 * 100` (3 pages of 100. Please make an [issue](https://github.com/Seluj78/IntraPy/issues) if that ever becomes not enough). 
+
+The list of achievements will be returned in a list:
+```json
+[
+   {
+      'id':ID,
+      'name':'NAME',
+      'description':'DESCRIPTION',
+      'tier':'TIER',
+      'kind':'KIND',
+      'visible':XXX,
+      'image':'IMG',
+      'nbr_of_success':XXX,
+      'users_url':'USERS_URL',
+      'achievements':[
+
+      ],
+      'parent':XXX,
+      'title':XXX
+   },
+   {
+      'id':ID,
+      'name':'NAME',
+      'description':'DESCRIPTION',
+      'tier':'TIER',
+      'kind':'KIND',
+      'visible':XXX,
+      'image':'IMG',
+      'nbr_of_success':XXX,
+      'users_url':'USERS_URL',
+      'achievements':[
+
+      ],
+      'parent':XXX,
+      'title':XXX
+   },
+   {
+      'id':ID,
+      'name':'NAME',
+      'description':'DESCRIPTION',
+      'tier':'TIER',
+      'kind':'KIND',
+      'visible':XXX,
+      'image':'IMG',
+      'nbr_of_success':XXX,
+      'users_url':'USERS_URL',
+      'achievements':[
+
+      ],
+      'parent':XXX,
+      'title':XXX
+   },
+   ...
+]
+```
+Of course here the list is formatted but if you execute this:
+```python
+from IntraPy import IntraPy
+from IntraPy import achievement_handler
+
+app_token = IntraPy.init()
+
+print(achievement_handler.get_all_achievements_cursus(app_token))
 ```
 you'll get something like this:
 ```json
