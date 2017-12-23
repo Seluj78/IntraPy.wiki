@@ -8,8 +8,10 @@ Once installed, You'll need to create a `settings.ini` file. This file shall be 
 [settings]
 APP_UID=XXX
 APP_SECRET=XXX
+TOKEN_FILE=YYY
 ```
 With the `XXX` replaced by the `UID` and `SECRET` provided by 42.
+And `YYY` corresponding to the path/filename where you want your app token to be stored. Can be anywhere. I would recommend just using `.app_token` to make troubleshooting easy
 
 Once that file is created, simply import the init function from the package
 ```python
@@ -17,7 +19,7 @@ from IntraPy import IntraPy
 
 app_token = IntraPy.init()
 ````
-This function will send a request to `https://api.intra.42.fr/oauth/token` to get the token from the api and return it. It will also write it to a file named `.app_token` so that if init is called later again, it doesnt have to request again a new token but simply use the one in the file.
+This function will send a request to `https://api.intra.42.fr/oauth/token` to get the token from the api and return it. It will also write it to TOKEN_FILE so that if init is called later again, it doesnt have to request again a new token but simply use the one in the file.
 
 One you `app_token` received, you can simply start using the functions related to the endpoints.
 ```python
