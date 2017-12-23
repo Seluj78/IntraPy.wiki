@@ -1,4 +1,4 @@
-To update the project on pip (for mainainers) you'll need a `~/.pypirc` file like so:
+To update the project on pip, you'll need a `~/.pypirc` file like so:
 ```
 [distutils]
 index-servers =
