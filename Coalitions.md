@@ -36,7 +36,7 @@ Coalition Name
 coalitions_get_names(app_token: str)
 # Where app_token is the return value of the init() function
 ```
-This function will return the coalitions names in a list in the ascending order based on points
+This function will return the coalitions names in a list (Need to figure out the sort)
 ```
 ['Coalition Name', 'Coalition Name', 'Coalition Name', 'Coalition Name']
 ```
@@ -66,7 +66,7 @@ coalition_slug
 coalitions_get_slugs(app_token: str)
 # Where app_token is the return value of the init() function
 ```
-This function will return the coalitions slugs in a list in the ascending order based on points
+This function will return the coalitions slugs in a list  (Need to figure out the sort)
 ```
 ['coalition_name', 'coalition_name', 'coalition_name', 'coalition_name']
 ```
@@ -96,7 +96,7 @@ coalition_score
 coalitions_get_scores(app_token: str)
 # Where app_token is the return value of the init() function
 ```
-This function will return the coalitions scores in a list in the ascending order based on points
+This function will return the coalitions scores in a list (Need to figure out the sort)
 ```
 ['coalition_score', 'coalition_score', 'coalition_score', 'coalition_score']
 ```
