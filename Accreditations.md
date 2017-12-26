@@ -1,6 +1,6 @@
 To use the `Accreditation Handler`, you must import it first:
 ```python
-from IntraPy import accreditation_handler
+from IntraPy.accreditation_handler import accreditation_handler
 ```
 
 Once imported, Theses functions will be available to you:
@@ -14,7 +14,7 @@ get_all_accreditations(app_token: str)
 # Where app_token is the return value of the init() function
 ```
 
-This function will return all the accreditations up to `100 * 10` (10 pages of 100. Please make an [issue](https://github.com/Seluj78/IntraPy/issues) if that ever becomes not enough). 
+This function will return all the accreditations up to `100 * 10` (10 pages of 100. Please make an [issue](https://github.com/Seluj78/IntraPy/issues) if that ever becomes not enough).
 
 The list of accreditations will be returned in a list:
 ```json
@@ -46,7 +46,7 @@ The list of accreditations will be returned in a list:
 Of course here the list is formatted but if you execute this:
 ```python
 from IntraPy import IntraPy
-from IntraPy import accreditation_handler
+from IntraPy.accreditation_handler import accreditation_handler
 
 app_token = IntraPy.init()
 
@@ -95,7 +95,7 @@ The list of accreditations will be returned in a list:
 Of course here the list is formatted but if you execute this:
 ```python
 from IntraPy import IntraPy
-from IntraPy import accreditation_handler
+from IntraPy.accreditation_handler import accreditation_handler
 
 app_token = IntraPy.init()
 
@@ -125,7 +125,7 @@ The info will be returned on a json form:
 Of course here the list is formatted but if you execute this:
 ```python
 from IntraPy import IntraPy
-from IntraPy import accreditation_handler
+from IntraPy.accreditation_handler import accreditation_handler
 
 app_token = IntraPy.init()
 
