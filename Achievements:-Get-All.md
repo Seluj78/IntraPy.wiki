@@ -1,3 +1,8 @@
+* [get_all_achievements](#get_all_achievements)
+* [get_all_achievements_campus](#get_all_achievements_campus)
+* [get_all_achievements_cursus](#get_all_achievements_cursus)
+
+
 ## get_all_achievements
 ```python
 get_all_achievements(app_token: str)
