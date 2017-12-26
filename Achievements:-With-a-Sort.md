@@ -153,7 +153,7 @@ from IntraPy.achievement_handler import sort_achievements
 
 app_token = IntraPy.init()
 
-print(sort_achievements.get_all_achievements_with_sort(app_token, SORT_PARAMETER, CAMPUS_ID))
+print(sort_achievements.get_all_achievements_with_sort_campus(app_token, SORT_PARAMETER, CAMPUS_ID))
 ```
 you'll get something like this:
 ```json
@@ -232,7 +232,7 @@ from IntraPy.achievement_handler import sort_achievements
 
 app_token = IntraPy.init()
 
-print(sort_achievements.get_all_achievements_with_sort(app_token, SORT_PARAMETER, CURSUS_ID))
+print(sort_achievements.get_all_achievements_with_sort_cursus(app_token, SORT_PARAMETER, CURSUS_ID))
 ```
 you'll get something like this:
 ```json
