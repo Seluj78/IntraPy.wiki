@@ -153,7 +153,7 @@ from IntraPy.achievement_handler import filter_achievements
 
 app_token = IntraPy.init()
 
-print(filter_achievements.get_all_achievements_with_filter(app_token, FILTER_PARAMETER, CAMPUS_ID))
+print(filter_achievements.get_all_achievements_with_filter_campus(app_token, FILTER_PARAMETER, CAMPUS_ID))
 ```
 you'll get something like this:
 ```json
@@ -232,7 +232,7 @@ from IntraPy.achievement_handler import filter_achievements
 
 app_token = IntraPy.init()
 
-print(filter_achievements.get_all_achievements_with_filter(app_token, FILTER_PARAMETER, CURSUS_ID))
+print(filter_achievements.get_all_achievements_with_filter_cursus(app_token, FILTER_PARAMETER, CURSUS_ID))
 ```
 you'll get something like this:
 ```json
