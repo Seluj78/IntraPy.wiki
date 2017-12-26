@@ -25,3 +25,7 @@ git push --tags origin master
 python setup.py sdist
 twine upload dist/*
 ```
+or
+```
+python setup.py register sdist upload
+```
