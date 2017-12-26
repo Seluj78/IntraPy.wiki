@@ -81,7 +81,7 @@ print(paginate_achievements.get_achievements_page_number_and_size(app_token, 1, 
 
 ## get_achievements_page_number_and_size_campus
 ```python
-get_achievements_page_number_and_size(app_token: str, page_number: int, page_size: int, campus_id: int)
+get_achievements_page_number_and_size_campus(app_token: str, page_number: int, page_size: int, campus_id: int)
 # Where app_token is the return value of the init() function,
 # page_number the page number where you want your achievements from,
 # page_size a number between 1 and 100 of how many achievements you'd like per page
@@ -149,7 +149,7 @@ from IntraPy.achievement_handler import paginate_achievements
 
 app_token = IntraPy.init()
 
-print(paginate_achievements.get_achievements_page_number_and_size(app_token, 1, 3))
+print(paginate_achievements.get_achievements_page_number_and_size_campus(app_token, 1, 3, CAMPUS_ID))
 # Which will return the first page containing 3 achievements
 ```
 ```json
@@ -226,7 +226,7 @@ from IntraPy.achievement_handler import paginate_achievements
 
 app_token = IntraPy.init()
 
-print(paginate_achievements.get_achievements_page_number_and_size(app_token, 1, 3))
+print(paginate_achievements.get_achievements_page_number_and_size_cursus(app_token, 1, 3, CURSUS_ID))
 # Which will return the first page containing 3 achievements
 ```
 ```json
