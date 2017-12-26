@@ -29,3 +29,5 @@ or
 ```
 python setup.py register sdist upload
 ```
+
+or, if I ever succeed to get it fixed, use the [update](https://github.com/Seluj78/IntraPy/blob/master/scripts/update.sh) script located in `scripts/update.sh`
