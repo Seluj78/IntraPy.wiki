@@ -23,11 +23,10 @@ This function will send a request to `https://api.intra.42.fr/oauth/token` to ge
 
 One you `app_token` received, you can simply start using the functions related to the endpoints.
 ```python
-from IntraPy import IntraPy 
-from IntraPy import coalition_handler
+from IntraPy import IntraPy
+from IntraPy.coalition_handler import coalition_handler
 
-app_token = IntraPy.init() 
-
+app_token = IntraPy.init()
 print(coalition_handler.coalitions_get_scores(app_token))
 ```
 This will print the current scores of all coalitions
