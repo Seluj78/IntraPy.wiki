@@ -13,20 +13,31 @@ TOKEN_FILE=YYY
 With the `XXX` replaced by the `UID` and `SECRET` provided by 42.
 And `YYY` corresponding to the path/filename where you want your app token to be stored. Can be anywhere. I would recommend just using `.app_token` to make troubleshooting easy
 
-Once that file is created, simply import the init function from the package
+Once that file is created, simply import the package main file `IntraPy` and call the main class to initialize it
 ```python
 from IntraPy import IntraPy
 
-app_token = IntraPy.init()
-````
-This function will send a request to `https://api.intra.42.fr/oauth/token` to get the token from the api and return it. It will also write it to TOKEN_FILE so that if init is called later again, it doesnt have to request again a new token but simply use the one in the file.
+api = IntraPy.IntraPy()
+```
 
-One you `app_token` received, you can simply start using the functions related to the endpoints.
+On a side note, this init function is also called when calling the other classes.
+
+This function will send a request to `https://api.intra.42.fr/oauth/token` to get the token from the api and store it. It will also write it to TOKEN_FILE so that if init is called later again, it doesnt have to request again a new token but simply use the one in the file.
+
+One done, you can simply start using the functions related to the endpoints.
 ```python
 from IntraPy import IntraPy
 from IntraPy.coalition_handler import coalition_handler
 
-app_token = IntraPy.init()
-print(coalition_handler.coalitions_get_scores(app_token))
+api = IntraPy.IntraPy()
+coalition = coalition_handler.Coalitions()
+print(coalition.coalitions_get_scores())
+```
+Or
+```python
+from IntraPy.coalition_handler import coalition_handler
+
+coalition = coalition_handler.Coalitions()
+print(coalition.coalitions_get_scores())
 ```
 This will print the current scores of all coalitions
