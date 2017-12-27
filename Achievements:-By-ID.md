@@ -1,6 +1,6 @@
-## get_achievement_by_id
+## by_id
 ```python
-get_achievement_by_id(self, achievement_id: int):
+by_id(self, achievement_id: int):
 # Where achievement_id is the id of the wanted achievement
 ```
 This function will return to you in a json form all the info on the achievement corresponding the given achievement id.
