@@ -1,8 +1,7 @@
 ## get_achievement_by_id
 ```python
-get_achievement_by_id(app_token: str, achievement_id: int):
-# Where app_token is the return value of the init() function
-# and achievement_id the id of the wanted achievement
+get_achievement_by_id(self, achievement_id: int):
+# Where achievement_id is the id of the wanted achievement
 ```
 This function will return to you in a json form all the info on the achievement corresponding the given achievement id.
 ```json
@@ -25,12 +24,10 @@ This function will return to you in a json form all the info on the achievement 
 ```
 Of course here the list is formatted but if you execute this:
 ```python
-from IntraPy import IntraPy
-from IntraPy.achievement_handler import achievement_by_id
+from IntraPy.achievement_handler import achievements
 
-app_token = IntraPy.init()
-
-print(achievement_by_id.get_achievement_by_id(app_token, ACHIEVEMENT_ID))
+achievements = achievements.Achievements()
+print(achievements.by_id(1))
 ```
 you'll get something like this:
 ```json
