@@ -4,14 +4,14 @@ from IntraPy.coalition_handler import coalitions
 ```
 
 Once imported, Theses functions will be available to you:
-* [Coalitions.coalition_get_name](#Coalitions.coalition_get_name)
-* [Coalitions.coalitions_get_names](#Coalitions.coalitions_get_names)
-* [Coalitions.coalition_get_slug](#Coalitions.coalition_get_slug)
-* [Coalitions.coalitions_get_slugs](#Coalitions.coalitions_get_slugs)
-* [Coalitions.coalition_get_score](#Coalitions.coalition_get_score)
-* [Coalitions.coalitions_get_scores](#Coalitions.coalitions_get_scores)
+* [coalition_get_name](#coalition_get_name)
+* [coalitions_get_names](#coalitions_get_names)
+* [coalition_get_slug](#coalition_get_slug)
+* [coalitions_get_slugs](#coalitions_get_slugs)
+* [coalition_get_score](#coalition_get_score)
+* [coalitions_get_scores](#coalitions_get_scores)
 
-## Coalitions.coalition_get_name
+## coalition_get_name
 ```python
 coalition_get_name(self, coalition: int)
 # Where coalition is the coalition id you want to get the name from.
@@ -30,7 +30,7 @@ print(coalition_handler.coalition_get_name(app_token, ID))
 Coalition Name
 ```
 
-## Coalitions.coalitions_get_names
+## coalitions_get_names
 ```python
 coalitions_get_names(self)
 ```
@@ -39,7 +39,7 @@ This function will return the coalitions names in a list (Need to figure out the
 ['Coalition Name', 'Coalition Name', 'Coalition Name', 'Coalition Name']
 ```
 
-## Coalitions.coalition_get_slug
+## coalition_get_slug
 ```python
 coalition_get_slug(self, coalition: int)
 # Where coalition is the coalition id you want to get the slug from.
@@ -58,7 +58,7 @@ print(coalition_handler.coalition_get_slug(app_token, ID))
 coalition_slug
 ```
 
-## Coalitions.coalitions_get_slugs
+## coalitions_get_slugs
 ```python
 coalitions_get_slugs(self)
 ```
@@ -67,7 +67,7 @@ This function will return the coalitions slugs in a list  (Need to figure out th
 ['coalition_name', 'coalition_name', 'coalition_name', 'coalition_name']
 ```
 
-## Coalitions.coalition_get_score
+## coalition_get_score
 ```python
 coalition_get_score(self, coalition: int)
 # Where coalition is the coalition id you want to get the score from.
@@ -86,7 +86,7 @@ print(coalition_handler.coalition_get_score(app_token, ID))
 coalition_score
 ```
 
-## Coalitions.coalitions_get_scores
+## coalitions_get_scores
 ```python
 coalitions_get_scores(self)
 ```
