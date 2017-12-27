@@ -1,6 +1,6 @@
 * [filter](#filter)
 * [campus_with_filter](#campus_with_filter)
-* [campus_with_cursus](#campus_with_cursus)
+* [cursus_with_filter](#cursus_with_filter)
 
 
 ## filter
