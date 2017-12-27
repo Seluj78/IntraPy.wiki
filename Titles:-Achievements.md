@@ -1,4 +1,4 @@
-## [Titles.get_all_achievements](https://github.com/Seluj78/IntraPy/blob/master/IntraPy/title_handler/achievements.py#L27)
+## [Titles.get_all_achievements](../blob/master/IntraPy/title_handler/achievements.py)
 ```python
 get_all_achievements(self, title_id: int):
 # Where tile_id is the title id from where you want your achievements
