@@ -19,12 +19,10 @@ coalition_get_name(self, coalition: int)
 The coalition id list changes based on who's first. You'll have to experiment with 0,1,2,3.
 This function simply returns a string containing the name of the requested coalition id.
 ```python
-from IntraPy import IntraPy
-from IntraPy import coalition_handler
+from IntraPy.coalition_handler import coalitions
 
-app_token = IntraPy.init()
-
-print(coalition_handler.coalition_get_name(app_token, ID))
+coalitions = coalitions.Coalitions()
+print(coalitions.get_name(COALITION_ID))
 ```
 ```
 Coalition Name
@@ -38,6 +36,12 @@ This function will return the coalitions names in a list (Need to figure out the
 ```
 ['Coalition Name', 'Coalition Name', 'Coalition Name', 'Coalition Name']
 ```
+```python
+from IntraPy.coalition_handler import coalitions
+
+coalitions = coalitions.Coalitions()
+print(coalitions.get_names())
+```
 
 ## coalition_get_slug
 ```python
@@ -47,12 +51,10 @@ coalition_get_slug(self, coalition: int)
 The coalition id list changes based on who's first. You'll have to experiment with 0,1,2,3.
 This function simply returns a string containing the slug of the requested coalition id.
 ```python
-from IntraPy import IntraPy
-from IntraPy import coalition_handler
+from IntraPy.coalition_handler import coalitions
 
-app_token = IntraPy.init()
-
-print(coalition_handler.coalition_get_slug(app_token, ID))
+coalitions = coalitions.Coalitions()
+print(coalitions.get_slug(COALITION_ID))
 ```
 ```
 coalition_slug
@@ -66,6 +68,12 @@ This function will return the coalitions slugs in a list  (Need to figure out th
 ```
 ['coalition_name', 'coalition_name', 'coalition_name', 'coalition_name']
 ```
+```python
+from IntraPy.coalition_handler import coalitions
+
+coalitions = coalitions.Coalitions()
+print(coalitions.get_slugs())
+```
 
 ## coalition_get_score
 ```python
@@ -75,12 +83,10 @@ coalition_get_score(self, coalition: int)
 The coalition id list changes based on who's first. You'll have to experiment with 0,1,2,3.
 This function simply returns a string containing the score of the requested coalition id.
 ```python
-from IntraPy import IntraPy
-from IntraPy import coalition_handler
+from IntraPy.coalition_handler import coalitions
 
-app_token = IntraPy.init()
-
-print(coalition_handler.coalition_get_score(app_token, ID))
+coalitions = coalitions.Coalitions()
+print(coalitions.get_score(COALITION_ID))
 ```
 ```
 coalition_score
@@ -94,4 +100,9 @@ This function will return the coalitions scores in a list (Need to figure out th
 ```
 ['coalition_score', 'coalition_score', 'coalition_score', 'coalition_score']
 ```
+```python
+from IntraPy.coalition_handler import coalitions
 
+coalitions = coalitions.Coalitions()
+print(coalitions.get_scores())
+```
