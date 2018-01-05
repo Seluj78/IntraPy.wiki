@@ -26,18 +26,13 @@ This function will send a request to `https://api.intra.42.fr/oauth/token` to ge
 
 One done, you can simply start using the functions related to the endpoints.
 ```python
-from IntraPy import IntraPy
-from IntraPy.coalition_handler import coalition_handler
+from IntraPy.achievement_handler.achievements import Achievements
 
-api = IntraPy.IntraPy()
-coalition = coalition_handler.Coalitions()
-print(coalition.coalitions_get_scores())
-```
-Or
-```python
-from IntraPy.coalition_handler import coalition_handler
+acc = Achievements()
 
-coalition = coalition_handler.Coalitions()
-print(coalition.coalitions_get_scores())
+a = acc.get_achievements()
+print(a)
 ```
-This will print the current scores of all coalitions
+This will print all the achievements
+
+Note that options can be passed to the functions
