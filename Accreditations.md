@@ -4,10 +4,10 @@ from IntraPy.accreditation_handler import accreditations
 ```
 
 Once imported, Theses functions will be available to you:
-* [get_all_accreditations](#get_all_accreditations)
+* [get_accreditations](#get_accreditations)
 * [get_accreditation_by_id](#get_accreditation_by_id)
 
-## get_all_accreditations
+## get_accreditations
 ```python
     def get_accreditations(self, **options):
 # Where options are the options you want to pass to get_accredidations
