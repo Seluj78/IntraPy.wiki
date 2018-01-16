@@ -15,7 +15,6 @@ Once imported, Theses functions will be available to you:
 
 Here's a list of all the parameters this function can take:
 
-
 * `page_number` (An int, defining which page you want to get your accreditations from)
 * `page_size` (An int, defining the number of accreditations you want to get)
 * `pretty` (A boolean, False by default. Set to True if you want the output to be formatted (The pretty option, when set to True doesn't modifies the behaviour of the list nor how you can access it))
