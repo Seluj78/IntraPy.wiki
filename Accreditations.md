@@ -15,11 +15,14 @@ Once imported, Theses functions will be available to you:
 
 Here's a list of all the parameters this function can take:
 
-```
-page_number # An int, defining which page you want to get your accreditations from
-page_size # An int, defining the number of accreditations you want to get
-pretty # A boolean, False by default. Set to True if you want the output to be formatted (The pretty option, when set to True doesn't modifies the behaviour of the list nor how you can access it)
-```
+
+* `page_number` (An int, defining which page you want to get your accreditations from)
+* `page_size` (An int, defining the number of accreditations you want to get)
+* `pretty` (A boolean, False by default. Set to True if you want the output to be formatted (The pretty option, when set to True doesn't modifies the behaviour of the list nor how you can access it))
+* `from_page` (An int, The page you want to start your loop from)
+* `to_page` (An int, The page you want to end your loop to)
+##### Please note that `page_number` variable has priority over `from_page` and `to_page`
+
 
 The list of accreditations will be returned in a list like so by default, if you print it:
 ```json
@@ -102,4 +105,4 @@ you'll get something like this:
 ```json
 {'id': ID, 'name': 'NAME', 'user_id': USER_ID, 'cursus_id': CURSUS_ID, 'validated': XXX}
 ```
-Important note: `pretty=True` isn't supported yet on `get_accreditation_by_id()`
+##### Important note: `pretty=True` isn't supported yet on `get_accreditation_by_id()`
