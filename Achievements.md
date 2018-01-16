@@ -5,6 +5,7 @@ from IntraPy.achievement_handler import achievements
 
 Once imported, Theses functions will be available to you:
 * [get_achievements](#get_achievements)
+* [get_achievements_by_id](#get_achievements_by_id)
 
 ## get_achievements
 ```python
@@ -122,6 +123,6 @@ print(achievements.get_achievement_by_id(1))
 ```
 you'll get something like this:
 ```json
-{'id': ID, 'name': 'NAME', 'user_id': USER_ID, 'cursus_id': CURSUS_ID, 'validated': XXX}
+{'id': 1, 'name': 'NAME', 'user_id': USER_ID, 'cursus_id': CURSUS_ID, 'validated': XXX}
 ```
 ##### Important note: `pretty=True` isn't supported yet on `get_achievement_by_id()`
