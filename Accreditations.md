@@ -77,6 +77,13 @@ accreditations = accreditations.Accreditations()
 print(accreditations.get_accreditations(page_number=2, page_size=5, pretty=True)) # This will return 5 accreditations from page 2 in a pretty format (The pretty option, when set to True doesn't modifies the behaviour of the list nor how you can access it)
 ```
 
+```python
+from IntraPy.accreditation_handler import accreditations
+
+accreditations = accreditations.Accreditations()
+print(accreditations.get_accreditations(from_page=2, to_page=5, pretty=True)) # This will all the accreditations from page 2 to page 5 (with a default page size of 30) in a pretty format (The pretty option, when set to True doesn't modifies the behaviour of the list nor how you can access it)
+```
+
 ## get_accreditation_by_id()
 ```python
     def get_accreditations_by_id(self, accreditation_id: int):
