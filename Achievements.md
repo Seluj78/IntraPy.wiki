@@ -94,3 +94,34 @@ from IntraPy.achievement_handler import achievements
 achievements = achievements.Achievements()
 print(achievements.get_achievements(sort="description")) # This will print all the achievements availables, sorted by description
 ```
+
+## get_achievement_by_id
+
+## get_achievement_by_id()
+```python
+    def get_achievements_by_id(self, achievement_id: int):
+# Where accredidation_id is the id of the accredidation you want to get more info on.
+```
+This function will return the info on a peculiar `id` you asked for.
+The info will be returned on a json form:
+```json
+{
+   'id':ID,
+   'name':'NAME',
+   'user_id':USER_ID,
+   'cursus_id':CURSUS_ID,
+   'validated':XXX
+}
+```
+Of course here the list is formatted but if you execute this:
+```python
+from IntraPy.achievement_handler import achievements
+
+achievements = achievements.Achievements()
+print(achievements.get_achievement_by_id(1))
+```
+you'll get something like this:
+```json
+{'id': ID, 'name': 'NAME', 'user_id': USER_ID, 'cursus_id': CURSUS_ID, 'validated': XXX}
+```
+##### Important note: `pretty=True` isn't supported yet on `get_achievement_by_id()`
