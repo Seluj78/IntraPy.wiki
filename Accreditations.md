@@ -5,35 +5,45 @@ from IntraPy.accreditation_handler import accreditations
 
 Once imported, Theses functions will be available to you:
 * [get_all_accreditations](#get_all_accreditations)
-* [get_accreditation_page_number_and_size](#get_accreditation_page_number_and_size)
 * [get_accreditation_by_id](#get_accreditation_by_id)
 
 ## get_all_accreditations
 ```python
-get_all_accreditations()
+    def get_accreditations(self, **options):
+# Where options are the options you want to pass to get_accredidations
 ```
 
-This function will return all the accreditations up to `100 * 10` (10 pages of 100. Please make an [issue](https://github.com/Seluj78/IntraPy/issues) if that ever becomes not enough).
+Here's a list of all the parameters this function can take:
 
-The list of accreditations will be returned in a list:
+```
+page_number # An int, defining which page you want to get your accreditations from
+page_size # An int, defining the number of accreditations you want to get
+pretty # A boolean, False by default. Set to True if you want the output to be formatted (The pretty option, when set to True doesn't modifies the behaviour of the list nor how you can access it)
+```
+
+The list of accreditations will be returned in a list like so by default, if you print it:
+```json
+[{'id': XXX, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX}, {'id': 2, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX}, {'id': 3, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX},...]
+```
+Or, with `pretty=True`:
 ```json
 [
    {
-      'id':1,
+      'id':X,
       'name':"XXX",
       'user_id':XXX,
       'cursus_id':XXX,
       'validated':XXX
    },
    {
-      'id':2,
+      'id':X,
       'name':"XXX",
       'user_id':XXX,
       'cursus_id':XXX,
       'validated':XXX
    },
    {
-      'id':3,
+      'id':X,
       'name':"XXX",
       'user_id':XXX,
       'cursus_id':XXX,
@@ -42,66 +52,32 @@ The list of accreditations will be returned in a list:
    ...
 ]
 ```
-Of course here the list is formatted but if you execute this:
+Here are a few examples to get you started:
+
 ```python
 from IntraPy.accreditation_handler import accreditations
 
 accreditations = accreditations.Accreditations()
-print(accreditations.get_all_accreditations())
-```
-you'll get something like this:
-```json
-[{'id': XXX, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX}, {'id': 2, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX}, {'id': 3, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX},...]
+print(accreditations.get_accreditations()) # This will print all the accreditations availables
 ```
 
-## get_accreditation_page_number_and_size()
-```python
-get_accreditation_page_number_and_size(page_number: int, page_size: int)
-# Where page_number is the page number you want to get
-# and page_size the number of accreditations you want per page
-```
-This function will return to you `page_size` of accreditations from page `page_number`
-The list of accreditations will be returned in a list:
-```json
-[
-   {
-      'id':1,
-      'name':"XXX",
-      'user_id':XXX,
-      'cursus_id':XXX,
-      'validated':XXX
-   },
-   {
-      'id':2,
-      'name':"XXX",
-      'user_id':XXX,
-      'cursus_id':XXX,
-      'validated':XXX
-   },
-   {
-      'id':3,
-      'name':"XXX",
-      'user_id':XXX,
-      'cursus_id':XXX,
-      'validated':XXX
-   },
-   ...
-]
-```
-Of course here the list is formatted but if you execute this:
 ```python
 from IntraPy.accreditation_handler import accreditations
 
 accreditations = accreditations.Accreditations()
-print(accreditations.get_accreditation_page_number_and_size(1, 3))
+print(accreditations.get_accreditations(pretty=True)) # This will print all the accreditations availables, in a formatted form (The pretty option, when set to True doesn't modifies the behaviour of the list nor how you can access it)
 ```
-you'll get something like this:
-```json
-[{'id': XXX, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX}, {'id': 2, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX}, {'id': 3, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX},...]
+
+```python
+from IntraPy.accreditation_handler import accreditations
+
+accreditations = accreditations.Accreditations()
+print(accreditations.get_accreditations(page_number=2, page_size=5, pretty=True)) # This will return 5 accreditations from page 2 in a pretty format (The pretty option, when set to True doesn't modifies the behaviour of the list nor how you can access it)
 ```
+
 ## get_accreditation_by_id()
 ```python
-get_accredidation_by_id(accreditation_id: int)
+    def get_accreditations_by_id(self, accreditation_id: int):
 # Where accredidation_id is the id of the accredidation you want to get more info on.
 ```
 This function will return the info on a peculiar `id` you asked for.
@@ -126,3 +102,4 @@ you'll get something like this:
 ```json
 {'id': ID, 'name': 'NAME', 'user_id': USER_ID, 'cursus_id': CURSUS_ID, 'validated': XXX}
 ```
+Important note: `pretty=True` isn't supported yet on `get_accreditation_by_id()`
