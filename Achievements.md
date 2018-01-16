@@ -117,9 +117,8 @@ achievements = achievements.Achievements()
 print(achievements.get_achievements(sort="description")) # This will print all the achievements availables, sorted by description
 ```
 
-## get_achievement_by_id
 
-## get_achievement_by_id()
+## get_achievement_by_id
 ```python
     def get_achievements_by_id(self, achievement_id: int):
 # Where accredidation_id is the id of the accredidation you want to get more info on.
