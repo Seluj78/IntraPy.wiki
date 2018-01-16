@@ -5,7 +5,7 @@ from IntraPy.achievement_handler import achievements
 
 Once imported, Theses functions will be available to you:
 * [get_achievements](#get_achievements)
-* [get_achievements_by_id](#get_achievements_by_id)
+* [get_achievement_by_id](#get_achievement_by_id)
 
 ## get_achievements
 ```python
