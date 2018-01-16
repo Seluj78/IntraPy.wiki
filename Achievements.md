@@ -28,33 +28,54 @@ Here's a list of all the parameters this function can take:
 
 The list of accreditations will be returned in a list like so by default, if you print it:
 ```json
-[{'id': XXX, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX}, {'id': 2, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX}, {'id': 3, 'name': "XXX", 'user_id': XXX, 'cursus_id': XXX, 'validated': XXX},...]
+[{'id': XXX, 'name': 'XXX', 'description': 'XXX', 'tier': 'XXX', 'kind': 'XXX', 'visible': XXX, 'image': 'XXX', 'nbr_of_success': XXX, 'users_url': 'XXX', 'achievements': [], 'parent': XXX, 'title': XXX}, {'id': XXX, 'name': 'XXX', 'description': 'XXX', 'tier': 'XXX', 'kind': 'XXX', 'visible': XXX, 'image': 'XXX', 'nbr_of_success': XXX, 'users_url': 'XXX', 'achievements': [], 'parent': XXX, 'title': XXX}, {'id': XXX, 'name': 'XXX', 'description': 'XXX', 'tier': 'XXX', 'kind': 'XXX', 'visible': XXX, 'image': 'XXX', 'nbr_of_success': XXX, 'users_url': 'XXX', 'achievements': [], 'parent': XXX, 'title': XXX} ...]
 ```
 Or, with `pretty=True`:
 ```json
 [
-   {
-      'id':X,
-      'name':"XXX",
-      'user_id':XXX,
-      'cursus_id':XXX,
-      'validated':XXX
-   },
-   {
-      'id':X,
-      'name':"XXX",
-      'user_id':XXX,
-      'cursus_id':XXX,
-      'validated':XXX
-   },
-   {
-      'id':X,
-      'name':"XXX",
-      'user_id':XXX,
-      'cursus_id':XXX,
-      'validated':XXX
-   },
-   ...
+    {
+        "achievements": [],
+        "description": "XXX",
+        "id": 1,
+        "image": "XXX",
+        "kind": "XXX",
+        "name": "XXX",
+        "nbr_of_success": XXX,
+        "parent": XXX,
+        "tier": "XXX",
+        "title": XXX,
+        "users_url": "XXX,
+        "visible": XXX
+    },
+    {
+        "achievements": [],
+        "description": "XXX",
+        "id": XXX,
+        "image": "XXX",
+        "kind": "XXX",
+        "name": "XXX",
+        "nbr_of_success": XXX,
+        "parent": XXX,
+        "tier": "XXX",
+        "title": XXX,
+        "users_url": "XXX",
+        "visible": XXX
+    },
+    {
+        "achievements": [],
+        "description": "XXX",
+        "id": XXX,
+        "image": "XXX",
+        "kind": "XXX",
+        "name": "XXX",
+        "nbr_of_success": XXX,
+        "parent": XXX,
+        "tier": "XXX",
+        "title": XXX,
+        "users_url": "XXX",
+        "visible": XXX
+    },
+    ...
 ]
 ```
 
@@ -107,12 +128,19 @@ This function will return the info on a peculiar `id` you asked for.
 The info will be returned on a json form:
 ```json
 {
-   'id':ID,
-   'name':'NAME',
-   'user_id':USER_ID,
-   'cursus_id':CURSUS_ID,
-   'validated':XXX
-}
+    "achievements": [],
+    "description": "XXX",
+    "id": 1,
+    "image": "XXX",
+    "kind": "XXX",
+    "name": "XXX",
+    "nbr_of_success": XXX,
+    "parent": XXX,
+    "tier": "XXX",
+    "title": XXX,
+    "users_url": "XXX,
+    "visible": XXX
+    }
 ```
 Of course here the list is formatted but if you execute this:
 ```python
@@ -123,6 +151,6 @@ print(achievements.get_achievement_by_id(1))
 ```
 you'll get something like this:
 ```json
-{'id': 1, 'name': 'NAME', 'user_id': USER_ID, 'cursus_id': CURSUS_ID, 'validated': XXX}
+{'id': XXX, 'name': 'XXX', 'description': 'XXX', 'tier': 'XXX', 'kind': 'XXX', 'visible': XXX, 'image': 'XXX', 'nbr_of_success': XXX, 'users_url': 'XXX', 'achievements': [], 'parent': XXX, 'title': XXX}
 ```
 ##### Important note: `pretty=True` isn't supported yet on `get_achievement_by_id()`
