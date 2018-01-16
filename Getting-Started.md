@@ -35,4 +35,4 @@ print(a)
 ```
 This will print all the achievements
 
-Note that options can be passed to the functions
+Note that options can be passed to the functions. A simple example is the boolean `pretty`. By default set to false, if set to true, when printed, the results will be formatted 
