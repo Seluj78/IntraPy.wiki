@@ -13,6 +13,8 @@ TOKEN_FILE=YYY
 With the `XXX` replaced by the `UID` and `SECRET` provided by 42.
 And `YYY` corresponding to the path/filename where you want your app token to be stored. Can be anywhere. I would recommend just using `.app_token` to make troubleshooting easy
 
+Please note that the `UID` and `SECRET` in the [`settings.ini.example`](https://github.com/Seluj78/IntraPy/blob/master/settings.ini.example) file are the result of my head smashing the keyboard, and not any real auth token of any kind
+
 Once that file is created, simply import the package main file `IntraPy` and call the main class to initialize it
 ```python
 from IntraPy import IntraPy
