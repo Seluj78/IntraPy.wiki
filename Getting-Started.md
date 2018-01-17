@@ -3,7 +3,7 @@
 To get started, You'll first need to install the package. You can either clone it to have it locally or use the easy way and install it with pip.
 To do so, just type `pip install IntraPy` in your favorite terminal.
 
-Once installed, You'll need to create a `settings.ini` file. This file shall be structure like so :
+Once installed, You'll need to create a [`settings.ini`](https://github.com/Seluj78/IntraPy/blob/master/settings.ini.example) file. This file shall be structure like so :
 ```
 [settings]
 APP_UID=XXX
