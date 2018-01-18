@@ -111,4 +111,3 @@ you'll get something like this:
 ```json
 {'id': ID, 'name': 'NAME', 'user_id': USER_ID, 'cursus_id': CURSUS_ID, 'validated': XXX}
 ```
-##### Important note: `pretty=True` isn't supported yet on `get_accreditation_by_id()`
