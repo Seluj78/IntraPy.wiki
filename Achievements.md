@@ -25,7 +25,7 @@ Here's a list of all the parameters this function can take:
 * `to_page` (An int, The page you want to end your loop to)
 * `sort` (A string. The sort field. Sorted by id asc by default. Please refer to [the api documentation](https://api.intra.42.fr/apidoc/2.0/achievements/index.html) for more info on what sort can be applied)
 * `filter` (A Filtering on one or more fields Example: To filter on achievements with the id field matching a_value or another_value: `filter="[id]=1,2"`. Please refer to [the api documentation](https://api.intra.42.fr/apidoc/2.0/achievements/index.html) for more info on what filter can be applied)
-* `range` **This is not implemented yet**
+* `range` Select on a particular range. Example: To range on achievements with the title_id field between min_value and max_value:`range="[title_id]=min_value,max_value"`
 ##### Please note that `page_number` variable has priority over `from_page` and `to_page`
 
 The list of accreditations will be returned in a list like so by default, if you print it:
@@ -173,7 +173,7 @@ Here's a list of all the parameters this function can take:
 * `to_page` (An int, The page you want to end your loop to)
 * `sort` (A string. The sort field. Sorted by id asc by default. Please refer to [the api documentation](https://api.intra.42.fr/apidoc/2.0/achievements/index.html) for more info on what sort can be applied)
 * `filter` (A Filtering on one or more fields Example: To filter on achievements_cursus with the id field matching a_value or another_value: `filter="[id]=1,2"`. Please refer to [the api documentation](https://api.intra.42.fr/apidoc/2.0/achievements_cursus/index.html) for more info on what filter can be applied)
-* `range` **This is not implemented yet**
+* `range` Select on a particular range. Example: To range on achievements with the title_id field between min_value and max_value:`range="[title_id]=min_value,max_value"`
 ##### Please note that `page_number` variable has priority over `from_page` and `to_page`
 
 The list of accreditations will be returned in a list like so by default, if you print it:
@@ -284,7 +284,7 @@ Here's a list of all the parameters this function can take:
 * `to_page` (An int, The page you want to end your loop to)
 * `sort` (A string. The sort field. Sorted by id asc by default. Please refer to [the api documentation](https://api.intra.42.fr/apidoc/2.0/achievements/index.html) for more info on what sort can be applied)
 * `filter` (A Filtering on one or more fields Example: To filter on achievements_campus with the id field matching a_value or another_value: `filter="[id]=1,2"`. Please refer to [the api documentation](https://api.intra.42.fr/apidoc/2.0/achievements/index.html) for more info on what filter can be applied)
-* `range` **This is not implemented yet**
+* `range` Select on a particular range. Example: To range on achievements with the title_id field between min_value and max_value:`range="[title_id]=min_value,max_value"`
 ##### Please note that `page_number` variable has priority over `from_page` and `to_page`
 
 The list of accreditations will be returned in a list like so by default, if you print it:
