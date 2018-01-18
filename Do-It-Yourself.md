@@ -4,7 +4,7 @@ If you'd prefer to do it yourself, and experiment, you can still use the functio
 from IntraPy import IntraPy
 
 api = IntraPy.IntraPy()
-ret = api.api_get("/v2/ENDPOINT")
+ret = api.api_get_single("/v2/ENDPOINT")
 print(ret)
 print(ret.content)
 ```
